@@ -1,0 +1,29 @@
+David Chen
+david.chen@example.com | (206) 555-0194 | Seattle, WA
+
+Summary
+Data Platform Engineer with 5 years of experience building scalable Python, Spark, Airflow, and Snowflake pipelines on AWS and Google Cloud.
+
+Education
+Master of Science in Data Science, University of Washington, 2020
+Bachelor of Science in Applied Mathematics, UC San Diego, 2018
+
+Work Experience
+Senior Data Engineer, Northstar FinTech (2021 - Present)
+Built streaming ingestion pipelines processing 40M daily events using Apache Kafka, PySpark, and PostgreSQL.
+Orchestrated 120+ batch analytics DAGs in Apache Airflow deployed with Docker and Terraform on AWS.
+Modeled star-schema warehouses in Snowflake and BigQuery, cutting warehouse compute spend by 31%.
+
+Data Engineer, Harbor Logistics (2020 - 2021)
+Developed automated ETL jobs in Python, SQL, and Linux bash scripting with MySQL reporting marts.
+
+Projects
+Real-Time Recruitment Telemetry Warehouse: Built Airflow + Spark + Snowflake pipeline with automated data quality checks.
+Vector Index Loader: Batch Python service syncing PostgreSQL records into search indexes.
+
+Certifications
+Google Cloud Professional Data Engineer
+AWS Certified Solutions Architect Associate
+
+Technical Skills
+Python, SQL, Apache Airflow, Apache Spark, Apache Kafka, Snowflake, BigQuery, PostgreSQL, MySQL, AWS, Google Cloud, Docker, Terraform, Linux, Git, CI/CD, Data Analysis

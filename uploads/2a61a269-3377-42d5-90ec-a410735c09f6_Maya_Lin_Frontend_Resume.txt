@@ -1,0 +1,27 @@
+Maya Lin
+maya.lin@example.com | (512) 555-0149 | Austin, TX
+
+Summary
+Frontend Engineer with 3.5 years of experience crafting WCAG-accessible React and TypeScript design systems and high-density analytics interfaces.
+
+Education
+Bachelor of Science in Human-Computer Interaction, University of Texas at Austin, 2021
+
+Work Experience
+Frontend Engineer, LinearGrid Software (2022 - Present)
+Owned shared React 19 component library built with TypeScript, Tailwind CSS, Vite, and Storybook.
+Collaborated directly with Figma designers to ship responsive tables, charts, and keyboard-accessible workflows.
+Integrated REST API and GraphQL data layers with Redux Toolkit caching.
+
+UI Developer, BrightFrame Studio (2021 - 2022)
+Built marketing and SaaS portals in HTML5, CSS3, JavaScript, and Next.js with 99 Lighthouse performance scores.
+
+Projects
+Accessible Data Grid Kit: Built zero-dependency React table primitive supporting column sorting and CSV exports.
+Design Token Pipeline: Automated Figma token sync into Tailwind CSS configurations via GitHub Actions.
+
+Certifications
+W3C Web Accessibility Specialist
+
+Technical Skills
+React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Next.js, Vite, Redux, GraphQL, REST API, Figma, Git, Agile, CI/CD

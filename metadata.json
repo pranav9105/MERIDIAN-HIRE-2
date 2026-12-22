@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Hire — Resume Screening & Job Matching Platform",
+  "description": "An intelligent resume screening, NLP skill extraction, hybrid semantic matching, and explainable candidate ranking platform for enterprise hiring teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

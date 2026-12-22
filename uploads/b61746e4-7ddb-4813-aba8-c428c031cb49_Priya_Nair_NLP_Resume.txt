@@ -1,0 +1,28 @@
+Priya Nair
+priya.nair@example.com | (646) 555-0123 | New York, NY
+
+Summary
+Applied NLP Scientist with 4 years of experience researching and deploying transformer models, PyTorch classifiers, and semantic matching engines.
+
+Education
+Master of Science in Machine Learning, Carnegie Mellon University, 2021
+Bachelor of Technology in Computer Science, NIT Trichy, 2019
+
+Work Experience
+Applied Scientist, Verba AI (2021 - Present)
+Fine-tuned Sentence Transformers and BERT models in PyTorch for domain-specific semantic search across 5M resumes.
+Built skill taxonomy extraction pipelines with spaCy, regex patterns, and Scikit-learn TF-IDF baselines.
+Shipped containerized FastAPI inference APIs on Kubernetes with GPU autoscaling and MLflow monitoring.
+
+Projects
+FairRanker Benchmark: Open-source PyTorch library evaluating demographic parity in automated shortlisting scores.
+Multilingual Resume Parser: End-to-end NLP extractor achieving 94% F1 on education and skill spans.
+
+Certifications
+TensorFlow Developer Certificate
+
+Achievements
+Published 2 ACL workshop papers on explainable information retrieval
+
+Technical Skills
+Python, PyTorch, TensorFlow, NLP, Machine Learning, Deep Learning, Transformers, spaCy, Scikit-learn, LLMs, FastAPI, SQL, PostgreSQL, Docker, Kubernetes, MLOps, AWS, Git

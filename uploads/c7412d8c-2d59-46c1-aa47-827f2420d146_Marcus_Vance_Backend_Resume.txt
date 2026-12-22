@@ -1,0 +1,24 @@
+Marcus Vance
+marcus.vance@example.com | (312) 555-0167 | Chicago, IL
+
+Summary
+Backend Engineer with 4 years of experience building high-throughput REST APIs, distributed systems, and relational database architectures in Python, Java, and Node.js.
+
+Education
+Bachelor of Science in Software Engineering, University of Illinois Urbana-Champaign, 2020
+
+Work Experience
+Backend Engineer, Meridian Pay (2022 - Present)
+Designed Node.js, Express.js, and TypeScript payment reconciliation microservices backed by PostgreSQL and Redis.
+Maintained Spring Boot legacy services and migrated batch SQL reporting jobs to Dockerized containers on AWS.
+Enforced JWT authentication, role-based access control, and OWASP security best practices.
+
+Software Developer, Orbit Systems (2020 - 2022)
+Built Python Django and Flask REST APIs with MySQL and MongoDB storage layers.
+
+Projects
+High-Throughput Webhook Queue: Distributed Node.js + Redis + PostgreSQL delivery worker with retry policies.
+Schema Migration CLI: Automated SQL diff validator written in TypeScript and Python.
+
+Technical Skills
+Java, Python, JavaScript, TypeScript, Node.js, Express.js, Django, Flask, Spring Boot, SQL, PostgreSQL, MySQL, MongoDB, Redis, REST API, Microservices, Docker, AWS, Git, Application Security

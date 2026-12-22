@@ -1,0 +1,19 @@
+Lucas Sterling
+lucas.sterling@example.com | (415) 555-0175 | San Francisco, CA
+
+Summary
+Computer Science graduate focused on web development with React, JavaScript, Node.js, and MongoDB.
+
+Education
+Bachelor of Science in Computer Science, San Jose State University, 2025
+
+Internships
+Frontend Engineering Intern, PulseWeb (Summer 2024)
+Created reusable React components using Tailwind CSS and connected them to REST API endpoints.
+
+Projects
+Campus Event Tracker: Built full-stack React, Express.js, and MongoDB web app with Git version control.
+Study Notes Search: Implemented basic keyword search index in JavaScript and HTML/CSS.
+
+Technical Skills
+JavaScript, React, HTML, CSS, Tailwind CSS, Node.js, Express.js, MongoDB, Git, REST API

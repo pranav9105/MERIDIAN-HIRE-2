@@ -1,0 +1,32 @@
+Ananya Kulkarni
+ananya.kulkarni@example.com | (415) 555-0182 | San Francisco, CA
+
+Summary
+Machine Learning Engineer with 4.5 years of experience building production NLP, semantic search, and candidate ranking systems using Python, PyTorch, and FastAPI.
+
+Education
+Master of Science in Computer Science, Stanford University, 2021
+Bachelor of Engineering in Computer Engineering, Pune Institute of Computer Technology, 2019
+
+Work Experience
+Senior ML Engineer, Lattice Systems (2022 - Present)
+Built hybrid retrieval pipelines combining TF-IDF, BM25, and Sentence Transformers improving top-5 recall by 24%.
+Deployed FastAPI inference microservices with Docker, Kubernetes, Redis caching, and AWS SageMaker.
+Implemented MLflow experiment tracking and automated Pytest evaluation suites in CI/CD.
+
+ML Engineer, ClearPath AI (2021 - 2022)
+Trained entity extraction models with spaCy and Scikit-learn on 1.2M enterprise documents stored in PostgreSQL.
+
+Projects
+Explainable Resume Matcher: Built PyTorch and Hugging Face semantic similarity engine with SHAP attribution.
+Contract Clause Extractor: Deployed FastAPI NLP pipeline using spaCy and SQLAlchemy for legal document parsing.
+
+Certifications
+AWS Certified Machine Learning Specialty
+DeepLearning.AI Natural Language Processing Specialization
+
+Achievements
+Best Applied NLP Paper Award at Regional Data Science Symposium 2023
+
+Technical Skills
+Python, PyTorch, Scikit-learn, NLP, Machine Learning, Deep Learning, spaCy, Transformers, FastAPI, SQL, PostgreSQL, Docker, Kubernetes, AWS, Redis, MLOps, Pytest, CI/CD, Git

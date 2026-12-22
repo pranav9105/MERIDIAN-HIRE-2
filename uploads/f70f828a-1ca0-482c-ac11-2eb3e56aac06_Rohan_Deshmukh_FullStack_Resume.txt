@@ -1,0 +1,29 @@
+Rohan Deshmukh
+candidate@meridianhire.io | +91 98230 55140 | Pune
+
+Summary
+Full-Stack Software Engineer with 3 years of experience developing React, TypeScript, and Node.js SaaS applications alongside Python ML APIs.
+
+Education
+Bachelor of Engineering in Computer Science, Pimpri Chinchwad College of Engineering and Research, 2022
+
+Work Experience
+Software Engineer, CloudCraft Labs (2022 - Present)
+Developed responsive analytics dashboards using React.js, TypeScript, Tailwind CSS, and Vite.
+Architected REST API services with Node.js, Express.js, JWT RBAC security, and PostgreSQL.
+Containerized backend microservices with Docker and configured GitHub Actions CI/CD pipelines.
+
+Internships
+Data Science Intern, InsightWave Analytics (2021 - 2022)
+Built Python Scikit-learn classification prototypes and SQL reporting dashboards.
+
+Projects
+Intelligent Resume Analyzer: Full-stack React, FastAPI, and MySQL screening tool using TF-IDF and cosine similarity.
+Inventory Pulse Dashboard: Real-time TypeScript, Node.js, Redis, and PostgreSQL web platform.
+
+Certifications
+Meta Front-End Developer Professional Certificate
+SQL and Relational Databases Certification
+
+Technical Skills
+JavaScript, TypeScript, React, Next.js, Node.js, Express.js, Python, FastAPI, SQL, PostgreSQL, MySQL, MongoDB, Redis, Tailwind CSS, REST API, Docker, Git, CI/CD, Machine Learning, Scikit-learn, NLP

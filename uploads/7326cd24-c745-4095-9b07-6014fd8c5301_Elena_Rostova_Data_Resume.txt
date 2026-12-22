@@ -1,0 +1,27 @@
+Elena Rostova
+elena.rostova@example.com | (617) 555-0118 | Boston, MA
+
+Summary
+Detail-oriented Data Analyst with 1.5 years of experience turning operational datasets into actionable dashboards with Python, SQL, Pandas, and Tableau.
+
+Education
+Bachelor of Science in Statistics, Boston University, 2023
+
+Work Experience
+Data Analyst, Beacon Health Analytics (2023 - Present)
+Wrote complex PostgreSQL and MySQL analytical queries and automated weekly reporting scripts in Python and Pandas.
+Built executive Power BI and Tableau dashboards tracking conversion funnels and cohort retention.
+
+Internships
+Analytics Intern, HarborRetail (2022 - 2023)
+Performed exploratory data analysis using Scikit-learn and NumPy.
+
+Projects
+Hiring Funnel Forecasting: Built regression baseline predicting time-to-fill across departments using Python and Scikit-learn.
+ETL Validation Scripts: Automated CSV ingestion and schema verification using Python and SQLite.
+
+Certifications
+Google Data Analytics Professional Certificate
+
+Technical Skills
+Python, SQL, Pandas, NumPy, Data Analysis, Scikit-learn, Machine Learning, PostgreSQL, MySQL, SQLite, Power BI, Tableau, Git
